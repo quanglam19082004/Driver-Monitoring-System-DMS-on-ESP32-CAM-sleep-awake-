@@ -1,0 +1,9 @@
+streamlit
+pyserial
+numpy
+pillow
+pandas
+matplotlib
+scikit-learn
+opencv-contrib-python>=4.10,<5
+mediapipe>=1.0.0
