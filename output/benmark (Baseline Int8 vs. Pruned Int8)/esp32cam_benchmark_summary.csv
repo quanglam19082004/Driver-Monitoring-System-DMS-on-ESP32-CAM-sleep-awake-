@@ -1,0 +1,3 @@
+﻿Mô hình,Số mẫu Test,Model Flash (KB),Tensor Arena Used (KB),Vị trí Arena RAM,Latency TB (ms),Latency Min (ms),Latency P95 (ms),Latency Max (ms),Throughput (FPS),Hardware Accuracy (%),Macro F1-Score (%)
+Baseline Int8,100,249.1,94.39,PSRAM,2670.03,2664.79,2670.74,2670.99,0.37,95.0,94.99
+Pruned Int8,100,14.79,33.11,PSRAM,243.63,243.23,244.1,244.37,4.1,95.0,94.99

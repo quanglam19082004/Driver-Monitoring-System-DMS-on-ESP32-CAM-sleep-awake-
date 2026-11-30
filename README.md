@@ -31,28 +31,38 @@ Hệ thống giám sát trạng thái buồn ngủ của tài xế theo thời g
 
 ---
 
+## Training Notebook & Artifacts
+
+- **Kaggle Notebook (Training, Convex L1 Pruning & Int8 Quantization):** [final-c-2 (Kaggle)](https://www.kaggle.com/code/quanglam19082004/final-c-2) (exported locally as `dms_convex_pruning_esp32cam.ipynb`)
+- **Report & Experiment Outputs:** `Báo cáo chuyền đề 2.pdf` và thư mục `output/` (chứa biểu đồ/CSV từ A/B Hardware Benchmark và ảnh chụp kết quả Live Demo).
+
+---
+
 ## Repository Structure
 
 ```text
 esp32cam_dms_pruning/
 ├── CMakeLists.txt
-├── sdkconfig.defaults          # ESP32 240 MHz, -O2, PSRAM 80 MHz, large app partition
+├── sdkconfig.defaults                # ESP32 240 MHz, -O2, PSRAM 80 MHz, large app partition
 ├── dependencies.lock
-├── make_stratified_test.py     # Script trích tập test MRL Eye phân tầng theo đối tượng
-├── main/                       # ESP-IDF C++ firmware & TFLite Micro models
+├── make_stratified_test.py           # Script trích tập test MRL Eye phân tầng theo đối tượng
+├── dms_convex_pruning_esp32cam.ipynb # Kaggle training & Convex Channel Pruning notebook
+├── Báo cáo chuyền đề 2.pdf           # Báo cáo dự án
+├── main/                             # ESP-IDF C++ firmware & TFLite Micro models
 │   ├── CMakeLists.txt
-│   ├── idf_component.yml       # esp-tflite-micro & esp32-camera
+│   ├── idf_component.yml             # esp-tflite-micro & esp32-camera
 │   ├── main.cpp
 │   ├── tflm_engine.cpp/.h
 │   ├── camera_driver.cpp/.h
 │   ├── uart_protocol.cpp/.h
 │   ├── model_baseline_data.h
 │   └── model_pruned_data.h
-└── dashboard/                  # Streamlit dashboard & UART host client
-    ├── app.py
-    ├── serial_client.py
-    ├── requirements.txt
-    └── models/face_landmarker.task
+├── dashboard/                        # Streamlit dashboard & UART host client
+│   ├── app.py
+│   ├── serial_client.py
+│   ├── requirements.txt
+│   └── models/face_landmarker.task
+└── output/                           # Benchmark CSV/PNG & Live Demo screenshots
 ```
 
 ---

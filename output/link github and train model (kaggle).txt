@@ -1,0 +1,2 @@
+Link github dự án: https://github.com/quanglam19082004/N44_2026_ChuyenDe2_Nhom20.git
+Link train model dự án (Kaggle): https://www.kaggle.com/code/quanglam19082004/final-c-2
